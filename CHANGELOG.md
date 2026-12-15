@@ -4,6 +4,17 @@ What changed in each version of Postmatch (called LastRound up to 1.0.6). To upd
 Update button in the dashboard, or download the newest `Postmatch-Setup.exe` and run it over
 your current version; your settings and recordings are kept.
 
+## 1.3.20 - 2026-12-15
+
+- **Ready right after the match, if you want.** Settings, File format has a new choice: "Keep
+  as recorded (fastest)". Your match isn't compressed after the game, so it shows up in Matches
+  a few seconds after you quit, not minutes later. The files are about 6 times bigger (about
+  7 GB for an hour instead of about 1 GB), so it's best with plenty of free space. The other
+  choices still compress as before.
+- **Space freed at once.** Once a match is ready, the recording it was made from is deleted
+  for good instead of going to the Recycle Bin, so you no longer need to empty it to get the
+  space back. Deleting a match yourself in the dashboard still sends it to the Recycle Bin.
+
 ## 1.3.19 - 2026-11-17
 
 - **No more matches cut into 5-minute pieces.** If Windows' scheduled task was the one that
