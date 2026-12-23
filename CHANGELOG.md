@@ -4,6 +4,18 @@ What changed in each version of Postmatch (called LastRound up to 1.0.6). To upd
 Update button in the dashboard, or download the newest `Postmatch-Setup.exe` and run it over
 your current version; your settings and recordings are kept.
 
+## 1.3.22 - 2026-12-24
+
+- **Watch a match right after the game.** "Play now" appears a few seconds after you quit, while
+  Postmatch is still getting the match ready. Until it's ready, skipping can be slow, and clips
+  and sharing have to wait. If you're still watching when it's done, Postmatch waits until you
+  close the player before it swaps in the finished video.
+- **Your voice is in the recording from the start.** Your mic is now mixed with the game sound
+  while you play, at the same level as before, not after the match. So you hear yourself in
+  "Play now" too, and a match is ready sooner.
+- **No more long wait at 99%.** Postmatch wrote the whole match to disk a second time at the end,
+  which took minutes for a long one. It no longer does.
+
 ## 1.3.21 - 2026-12-23
 
 - **A limit on the graphics memory a recording uses.** When your graphics card was very busy,
