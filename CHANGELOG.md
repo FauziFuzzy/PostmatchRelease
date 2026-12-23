@@ -4,6 +4,13 @@ What changed in each version of Postmatch (called LastRound up to 1.0.6). To upd
 Update button in the dashboard, or download the newest `Postmatch-Setup.exe` and run it over
 your current version; your settings and recordings are kept.
 
+## 1.3.21 - 2026-12-23
+
+- **A limit on the graphics memory a recording uses.** When your graphics card was very busy,
+  for example with a heavy game and a live stream or two, pictures waiting to be recorded could
+  pile up in its memory with no limit. Postmatch now keeps only a few waiting. If the card
+  can't keep up, the recording skips a picture instead of taking more memory from your game.
+
 ## 1.3.20 - 2026-12-15
 
 - **Ready right after the match, if you want.** Settings, File format has a new choice: "Keep
