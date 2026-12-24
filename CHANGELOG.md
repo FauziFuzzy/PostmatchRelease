@@ -4,6 +4,13 @@ What changed in each version of Postmatch (called LastRound up to 1.0.6). To upd
 Update button in the dashboard, or download the newest `Postmatch-Setup.exe` and run it over
 your current version; your settings and recordings are kept.
 
+## 1.3.23 - 2026-12-24
+
+- **"Keep as recorded" is ready seconds after you quit.** Postmatch used to copy the whole match
+  so players could skip around in it. It now adds what they need to the recording itself, so there
+  is no copy to wait for and no second 40 GB of disk space needed.
+- **Skipping works properly in "Play now"**, also while the match is still being compressed.
+
 ## 1.3.22 - 2026-12-24
 
 - **Watch a match right after the game.** "Play now" appears a few seconds after you quit, while
