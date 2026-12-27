@@ -4,6 +4,17 @@ What changed in each version of Postmatch (called LastRound up to 1.0.6). To upd
 Update button in the dashboard, or download the newest `Postmatch-Setup.exe` and run it over
 your current version; your settings and recordings are kept.
 
+## 1.3.24 - 2026-12-27
+
+- **One video per match.** When a game changed its window or resolution (Call of Duty does it at
+  the start), Postmatch started a new file. The picture is now scaled to fit your monitor's size
+  instead, so it stays one video. A picture in another shape, such as 4:3, gets black bars.
+- **Every match can be watched right after you quit**, also while another one is still being
+  processed or the next game is open. It says "Waiting for its turn" meanwhile.
+- **Delete a match before it is ready**: the bin beside it stops the work and moves the match to
+  the Recycle Bin.
+- **Lighter on your drive.** Joining, compressing and copying a match read at most 50 MB a second.
+
 ## 1.3.23 - 2026-12-24
 
 - **"Keep as recorded" is ready seconds after you quit.** Postmatch used to copy the whole match
