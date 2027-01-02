@@ -4,6 +4,15 @@ What changed in each version of Postmatch (called LastRound up to 1.0.6). To upd
 Update button in the dashboard, or download the newest `Postmatch-Setup.exe` and run it over
 your current version; your settings and recordings are kept.
 
+## 1.3.25 - 2027-01-02
+
+- **Lighter on your graphics card while recording, still at 60 fps.** Streaming and recording a
+  demanding game such as Battlefield 6 at the same time could make the game stutter. Postmatch now
+  prepares each picture before the video encoder gets it, uses the encoder's fastest setting, and
+  leaves out repeated pictures first when the encoder can't keep up.
+- **"Keep as recorded" really is ready without a copy.** The change in 1.3.23 didn't recognise the
+  recordings Windows makes, so matches were still copied, and skipping in "Play now" worked badly.
+
 ## 1.3.24 - 2026-12-27
 
 - **One video per match.** When a game changed its window or resolution (Call of Duty does it at
